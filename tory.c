@@ -101,7 +101,7 @@ int connect(int sockfd, const struct sockaddr *addr, socklen_t addrlen)
 
     int length = 6;
     if (type == 0)
-    { // ipv4 yea i know fucking !type works too, fuck you
+    {
         fprintf(stderr, "ipv4\n");
         length += 4;
         char chunk[length];
